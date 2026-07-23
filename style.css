@@ -88,6 +88,10 @@ body {
 .action-btn { border: 1px solid var(--border-strong); background: var(--bg); padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; }
 .action-btn:hover { background: #efeee9; }
 
+.preset-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.preset-btn { flex: 1 1 45%; border: 1px solid var(--border-strong); background: var(--bg); padding: 6px 8px; border-radius: 6px; cursor: pointer; font-size: 12px; color: var(--text); }
+.preset-btn:hover { background: var(--text); color: #fff; border-color: var(--text); }
+
 .hint-text { font-size: 12px; color: var(--muted); margin: 4px 0 0; }
 
 /* ---- Simulation ---- */

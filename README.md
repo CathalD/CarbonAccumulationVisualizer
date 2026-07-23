@@ -31,7 +31,14 @@ heterogeneity in k); the chart plots the spatial mean as the simulation advances
 
 1. **Null model** — the bare `I − kC` balance: input, loss, stock, and C*.
 2. **Disturbances** — pulse (stock removed at events), press (k raised after an
-   onset, lowering C*), and compound regimes, plus a live carbon-debt integral.
+   onset, lowering C*), compound, and a **cumulative** regime that adds
+   living-community input dieback, slow recovery, and an optional **tipping
+   point** (a one-way collapse latch) — the regime that can flip the ecosystem
+   into a net carbon **source** and drain its stored carbon. A **net-balance**
+   line (input − loss) makes sink-vs-source explicit, faint **"each stressor
+   alone"** ghost curves show that pulse + press interact (each survivable, both
+   together not), and one-click **scenario presets** set it all up. Plus a live
+   carbon-debt integral and a resilience read-out (interval vs recovery time).
 3. **Carbon pools** — three independent pools (aboveground, belowground, soil)
    summed to a total; the grid colours each cell as a proportional mix of the
    pool colours weighted by each pool's share of stock. Optional differential
